@@ -194,6 +194,57 @@
   "url": "https://www.law.go.kr/LSW/expcInfoP.do?expcSeq=329025"
  },
  {
+  "id": "detc:55200",
+  "source": "detc",
+  "sourceId": "55200",
+  "docNo": "2017헌바218",
+  "title": "구 대한적십자사 조직법 제14조 제1항 등 위헌소원",
+  "issuer": "헌법재판소",
+  "decidedAt": "2017-05-31",
+  "citedLaws": [],
+  "fields": [
+   "ORG"
+  ],
+  "issueTags": [],
+  "relevance": 80,
+  "review": "auto",
+  "url": "https://www.law.go.kr/LSW/detcInfoP.do?detcSeq=55200"
+ },
+ {
+  "id": "detc:54016",
+  "source": "detc",
+  "sourceId": "54016",
+  "docNo": "2017헌마39",
+  "title": "구 대한적십자사 조직법 제14조 제1항 등 위헌확인",
+  "issuer": "헌법재판소",
+  "decidedAt": "2017-02-15",
+  "citedLaws": [],
+  "fields": [
+   "ORG"
+  ],
+  "issueTags": [],
+  "relevance": 80,
+  "review": "auto",
+  "url": "https://www.law.go.kr/LSW/detcInfoP.do?detcSeq=54016"
+ },
+ {
+  "id": "detc:53369",
+  "source": "detc",
+  "sourceId": "53369",
+  "docNo": "2017헌바21",
+  "title": "구 대한적십자사 조직법 제14조 제1항 등 위헌소원",
+  "issuer": "헌법재판소",
+  "decidedAt": "2017-01-17",
+  "citedLaws": [],
+  "fields": [
+   "ORG"
+  ],
+  "issueTags": [],
+  "relevance": 80,
+  "review": "auto",
+  "url": "https://www.law.go.kr/LSW/detcInfoP.do?detcSeq=53369"
+ },
+ {
   "id": "detc:52981",
   "source": "detc",
   "sourceId": "52981",
